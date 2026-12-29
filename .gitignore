@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+*.log
+__pycache__/
+
+target/
+dependency-reduced-pom.xml
+*.class
+*.jar
+result.json
